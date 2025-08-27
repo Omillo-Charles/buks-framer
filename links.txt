@@ -1,0 +1,8 @@
+1: https://alphadesign-alter.framer.website/
+2: https://alphadesign-alter.framer.website/./changelog
+3: https://alphadesign-alter.framer.website/./contact
+4: https://alphadesign-alter.framer.website/./changelog/introducing-alter-1-0-7
+5: https://alphadesign-alter.framer.website/./changelog/introducing-alter-1-0-6
+6: https://alphadesign-alter.framer.website/./changelog/introducing-alter-1-0-5
+7: https://alphadesign-alter.framer.website/./changelog/introducing-alter-1-0-4
+8: https://alphadesign-alter.framer.website/./introducing-alter-1-0-6
